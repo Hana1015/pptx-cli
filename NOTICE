@@ -1,0 +1,15 @@
+pptx-cli
+Copyright 2026 Hana1015
+
+`pptx-cli` is licensed under the GNU General Public License v3.0 (GPL-3.0).
+See LICENSE for the full license text.
+
+Third-Party Components:
+  - Preset shape geometry definitions
+    (`src/pptx_cli/data/presetShapeDefinitions.xml.gz`) sourced from Apache POI
+    (https://poi.apache.org/, tag REL_5_5_1), licensed under the Apache License 2.0
+    (GPLv3-compatible): Copyright The Apache Software Foundation.
+
+Design Inspiration:
+  - OfficeCLI (https://github.com/iOfficeAI/OfficeCLI), Apache License 2.0
+  - Microsoft Freehand research on minimal agent interfaces
